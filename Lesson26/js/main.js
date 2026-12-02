@@ -33,7 +33,7 @@ var o = 101;
 console.log(o)
 
 var p =  20;
-q= ** 2;
+q= **2;
 console.log(p)
 
 var x = 5;
@@ -59,3 +59,40 @@ console.log(u)
 var v = 5;
 varw = 5;
 console.log(v ==w);
+
+var x = 6;
+var y = 7;
+console.log(v == x);
+
+var num1 = 100;
+var num2 = 10;
+console.log(num1> num2);
+
+var num3 = 1;
+var num4 = 2;
+console.log(num3> num4);
+
+var num5 = 123;
+var num6 = "123";
+console.log(num5 === num6);
+
+var FirstName = "Digital";
+var secondName= "School";
+var FullName = Firstname+ ''+ Lastname;
+console.log(fullname);
+
+var school = "Digital School"
+
+console.log("Hello from $(school")
+
+var age = 24;
+console.log(age >=18 && age <=65);
+
+var var1=5;
+var var2=6;
+console.log(var 1 == 5 ||var2 ==5);
+
+var var3 =9:
+var var4=10;
+console.log(!(var3 == var4));
+
