@@ -32,3 +32,26 @@ function toSeconds(minutes){
 }
 
 console.log(toSeconds(60))
+
+function triangleArea(baseLength,height){
+    return 0.5 * baseLength * height
+}
+
+console.log(triangleArea(5,7));
+
+var car ={
+    name:"BMW",
+    color:"red",
+    year:2023,
+    kilometers:0,
+    startEngine: function(){
+        alert("Vrooom!");
+    },
+      get getKilometers(){
+        return this.kilometers;
+      },
+      set setKilometers(km){
+        this.kilometers = km;
+      }
+};
+
